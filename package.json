@@ -22,7 +22,7 @@
     "@types/node": "^16.11.35",
     "@typescript-eslint/eslint-plugin": "^5.23.0",
     "@typescript-eslint/parser": "^5.23.0",
-    "@vanilla-extract/vite-plugin": "^3.1.6",
+    "@vanilla-extract/vite-plugin": "^5.2.6",
     "css-class-generator": "^2.0.0",
     "css-tree": "^2.1.0",
     "eslint": "^8.15.0",
@@ -31,10 +31,10 @@
     "eslint-plugin-prettier": "^4.0.0",
     "prettier": "^2.6.2",
     "typescript": "^4.6.4",
-    "vite": "^2.9.9",
+    "vite": "^8.4.6",
     "vite-plugin-html": "^3.2.0",
-    "vite-plugin-solid": "^2.2.6",
-    "vite-plugin-webfont-dl": "^2.0.0"
+    "vite-plugin-solid": "^2.11.17",
+    "vite-plugin-webfont-dl": "^3.14.1"
   },
   "dependencies": {
     "@a11y/focus-trap": "^1.0.5",
